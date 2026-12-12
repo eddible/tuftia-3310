@@ -108,3 +108,17 @@ hidden codes to dial:
 
 Settings such as the high score, carrier logo, backlight mode and LCD grid are
 saved between sessions.
+
+## License
+
+The code is released under the [MIT License](LICENSE): use it, change it,
+remix it or build it into your own projects, commercial or not. Just keep the
+license notice with the code.
+
+If you build your own Tuftia or use this code in something, a link back to
+this repo or the
+[Printables page](https://www.printables.com/model/1944643-tuftia-3310-a-3d-printed-homage-to-the-iconic-noki)
+would be much appreciated. I'd love to see what you make!
+
+The 3D model is published separately on Printables under the license shown
+there.
